@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تطبيق الجدولة</string>
+    <string name="add_event">إضافة حدث</string>
+    <string name="edit_event">تعديل الحدث</string>
+    <string name="delete_event">حذف الحدث</string>
+    <string name="event_title">عنوان الحدث</string>
+    <string name="event_description">الوصف</string>
+    <string name="event_time">الوقت</string>
+    <string name="reminder">تذكير</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="today">اليوم</string>
+    <string name="week">الأسبوع</string>
+    <string name="month">الشهر</string>
+</resources>
